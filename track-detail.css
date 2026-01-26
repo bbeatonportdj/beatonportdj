@@ -1,0 +1,709 @@
+/* ===============================
+   Track Detail Page Styles
+   =============================== */
+
+.track-detail-section {
+    padding-top: 120px;
+    padding-bottom: var(--spacing-2xl);
+    min-height: 100vh;
+}
+
+.back-link {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--spacing-xs);
+    color: var(--color-gray);
+    font-size: 0.95rem;
+    margin-bottom: var(--spacing-xl);
+    transition: var(--transition-fast);
+}
+
+.back-link:hover {
+    color: var(--color-red);
+}
+
+.track-detail-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--spacing-2xl);
+    margin-bottom: var(--spacing-2xl);
+}
+
+/* Cover Container */
+.track-cover-container {
+    position: sticky;
+    top: 120px;
+}
+
+.track-cover-large {
+    position: relative;
+    aspect-ratio: 1;
+    background: linear-gradient(135deg, var(--color-black-lighter) 0%, var(--color-black) 100%);
+    border-radius: var(--radius-lg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    border: 1px solid var(--glass-border);
+}
+
+.cover-art-large {
+    font-size: 8rem;
+    filter: grayscale(0.2);
+}
+
+.cover-glow {
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at center, rgba(255, 0, 51, 0.2) 0%, transparent 70%);
+    opacity: 0.5;
+    animation: glow-pulse 3s ease-in-out infinite;
+}
+
+@keyframes glow-pulse {
+
+    0%,
+    100% {
+        opacity: 0.3;
+    }
+
+    50% {
+        opacity: 0.6;
+    }
+}
+
+/* Waveform */
+.waveform {
+    margin-top: var(--spacing-lg);
+    height: 80px;
+    background: var(--color-black-lighter);
+    border-radius: var(--radius-md);
+    padding: var(--spacing-sm);
+    position: relative;
+    overflow: hidden;
+}
+
+.waveform-bars {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 100%;
+    gap: 2px;
+}
+
+.waveform-bar {
+    flex: 1;
+    background: var(--color-gray-dark);
+    border-radius: 2px;
+    transition: var(--transition-fast);
+}
+
+.waveform-bar.active {
+    background: var(--color-red);
+}
+
+.waveform-progress {
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 0%;
+    background: linear-gradient(90deg, rgba(255, 0, 51, 0.3), transparent);
+    pointer-events: none;
+}
+
+/* Track Info Container */
+.track-info-container {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-lg);
+}
+
+.track-badges {
+    display: flex;
+    gap: var(--spacing-sm);
+}
+
+.badge-genre {
+    padding: var(--spacing-xs) var(--spacing-md);
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: var(--radius-lg);
+    font-size: 0.85rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.badge-premium {
+    padding: var(--spacing-xs) var(--spacing-md);
+    background: var(--color-red-gradient);
+    border-radius: var(--radius-lg);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.badge-free {
+    padding: var(--spacing-xs) var(--spacing-md);
+    background: linear-gradient(135deg, #00c853, #00a844);
+    border-radius: var(--radius-lg);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.track-title-large {
+    font-family: var(--font-display);
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    line-height: 1.1;
+}
+
+.track-artist-large {
+    font-size: 1.3rem;
+    color: var(--color-gray);
+}
+
+.track-artist-large:hover {
+    color: var(--color-red);
+    cursor: pointer;
+}
+
+/* Track Stats */
+.track-stats {
+    display: flex;
+    gap: var(--spacing-xl);
+    padding: var(--spacing-lg);
+    background: var(--glass-bg);
+    border: 1px solid var(--glass-border);
+    border-radius: var(--radius-md);
+}
+
+.stat-item {
+    text-align: center;
+}
+
+.stat-value {
+    display: block;
+    font-family: var(--font-display);
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--color-red);
+}
+
+.stat-label {
+    font-size: 0.85rem;
+    color: var(--color-gray);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Track Description */
+.track-description h3 {
+    font-family: var(--font-display);
+    font-size: 1rem;
+    margin-bottom: var(--spacing-sm);
+    color: var(--color-gray);
+}
+
+.track-description p {
+    color: var(--color-white-muted);
+    line-height: 1.8;
+}
+
+/* Format Options */
+.track-formats h3 {
+    font-family: var(--font-display);
+    font-size: 1rem;
+    margin-bottom: var(--spacing-sm);
+    color: var(--color-gray);
+}
+
+.format-options {
+    display: flex;
+    gap: var(--spacing-sm);
+}
+
+.format-option {
+    flex: 1;
+    cursor: pointer;
+}
+
+.format-option input {
+    display: none;
+}
+
+.format-info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: var(--spacing-md);
+    background: var(--color-black-lighter);
+    border: 2px solid var(--glass-border);
+    border-radius: var(--radius-md);
+    transition: var(--transition-fast);
+}
+
+.format-option input:checked+.format-info {
+    border-color: var(--color-red);
+    background: rgba(255, 0, 51, 0.1);
+}
+
+.format-name {
+    font-weight: 600;
+    font-size: 1rem;
+}
+
+.format-quality {
+    font-size: 0.8rem;
+    color: var(--color-gray);
+}
+
+/* Price Section */
+.track-price-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--spacing-lg);
+    padding: var(--spacing-lg);
+    background: var(--glass-bg);
+    border: 1px solid var(--glass-border);
+    border-radius: var(--radius-md);
+}
+
+.price-display {
+    display: flex;
+    flex-direction: column;
+}
+
+.price-label {
+    font-size: 0.9rem;
+    color: var(--color-gray);
+}
+
+.price-value {
+    font-family: var(--font-display);
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--color-red);
+}
+
+.price-value.free {
+    color: #00c853;
+}
+
+.action-buttons {
+    display: flex;
+    gap: var(--spacing-sm);
+}
+
+.play-preview-btn .play-icon {
+    transition: var(--transition-fast);
+}
+
+.play-preview-btn.playing .play-icon {
+    display: none;
+}
+
+.play-preview-btn.playing::before {
+    content: '⏸';
+}
+
+/* Track Tags */
+.track-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--spacing-xs);
+}
+
+.tag {
+    padding: var(--spacing-xs) var(--spacing-sm);
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid var(--glass-border);
+    border-radius: var(--radius-lg);
+    font-size: 0.8rem;
+    color: var(--color-gray);
+    transition: var(--transition-fast);
+}
+
+.tag:hover {
+    border-color: var(--color-red);
+    color: var(--color-red);
+    cursor: pointer;
+}
+
+/* Artist Detail Section */
+.artist-detail-section {
+    margin-bottom: var(--spacing-2xl);
+}
+
+.artist-detail-card {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-xl);
+    padding: var(--spacing-xl);
+    background: var(--glass-bg);
+    border: 1px solid var(--glass-border);
+    border-radius: var(--radius-lg);
+}
+
+.artist-avatar-large {
+    width: 150px;
+    height: 150px;
+    background: var(--color-black-lighter);
+    border: 4px solid var(--color-red);
+    border-radius: var(--radius-full);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 4rem;
+    flex-shrink: 0;
+}
+
+.artist-info-detail h3 {
+    font-family: var(--font-display);
+    font-size: 1.8rem;
+    margin-bottom: var(--spacing-xs);
+}
+
+.artist-genre-detail {
+    color: var(--color-red);
+    font-size: 1rem;
+    margin-bottom: var(--spacing-sm);
+}
+
+.artist-bio {
+    color: var(--color-gray);
+    line-height: 1.7;
+    margin-bottom: var(--spacing-md);
+    max-width: 600px;
+}
+
+.artist-stats-detail {
+    display: flex;
+    gap: var(--spacing-lg);
+    margin-bottom: var(--spacing-md);
+}
+
+.artist-stats-detail span {
+    font-size: 0.9rem;
+    color: var(--color-gray);
+}
+
+.artist-stats-detail strong {
+    color: var(--color-white);
+}
+
+/* Related Tracks */
+.related-tracks-section h2 {
+    margin-bottom: var(--spacing-lg);
+}
+
+.related-tracks-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: var(--spacing-md);
+}
+
+.related-track-card {
+    background: var(--glass-bg);
+    border: 1px solid var(--glass-border);
+    border-radius: var(--radius-md);
+    padding: var(--spacing-md);
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    cursor: pointer;
+    transition: var(--transition-normal);
+}
+
+.related-track-card:hover {
+    border-color: var(--color-red);
+    transform: translateX(5px);
+}
+
+.related-track-cover {
+    width: 60px;
+    height: 60px;
+    background: var(--color-black-lighter);
+    border-radius: var(--radius-sm);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    flex-shrink: 0;
+}
+
+.related-track-info h4 {
+    font-size: 0.95rem;
+    margin-bottom: 4px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.related-track-info p {
+    font-size: 0.8rem;
+    color: var(--color-gray);
+}
+
+.related-track-price {
+    font-size: 0.85rem;
+    color: var(--color-red);
+    font-weight: 600;
+}
+
+/* Cart Sidebar */
+.cart-sidebar {
+    position: fixed;
+    top: 0;
+    right: -400px;
+    width: 400px;
+    height: 100vh;
+    background: var(--color-black-light);
+    border-left: 1px solid var(--glass-border);
+    z-index: 2000;
+    display: flex;
+    flex-direction: column;
+    transition: var(--transition-normal);
+}
+
+.cart-sidebar.active {
+    right: 0;
+}
+
+.cart-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: var(--spacing-lg);
+    border-bottom: 1px solid var(--glass-border);
+}
+
+.cart-header h2 {
+    font-family: var(--font-display);
+    font-size: 1.3rem;
+}
+
+.cart-close {
+    width: 40px;
+    height: 40px;
+    background: transparent;
+    color: var(--color-gray);
+    font-size: 1.5rem;
+    border-radius: var(--radius-full);
+    transition: var(--transition-fast);
+}
+
+.cart-close:hover {
+    background: rgba(255, 255, 255, 0.1);
+    color: var(--color-white);
+}
+
+.cart-items {
+    flex: 1;
+    overflow-y: auto;
+    padding: var(--spacing-md);
+}
+
+.cart-empty {
+    text-align: center;
+    padding: var(--spacing-2xl);
+    color: var(--color-gray);
+}
+
+.cart-empty-icon {
+    font-size: 4rem;
+    margin-bottom: var(--spacing-md);
+    opacity: 0.5;
+}
+
+.cart-item {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    padding: var(--spacing-sm);
+    background: var(--glass-bg);
+    border: 1px solid var(--glass-border);
+    border-radius: var(--radius-md);
+    margin-bottom: var(--spacing-sm);
+}
+
+.cart-item-cover {
+    width: 50px;
+    height: 50px;
+    background: var(--color-black-lighter);
+    border-radius: var(--radius-sm);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    flex-shrink: 0;
+}
+
+.cart-item-info {
+    flex: 1;
+}
+
+.cart-item-title {
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin-bottom: 2px;
+}
+
+.cart-item-artist {
+    font-size: 0.8rem;
+    color: var(--color-gray);
+}
+
+.cart-item-price {
+    font-weight: 600;
+    color: var(--color-red);
+    margin-right: var(--spacing-sm);
+}
+
+.cart-item-remove {
+    width: 30px;
+    height: 30px;
+    background: transparent;
+    color: var(--color-gray);
+    border-radius: var(--radius-full);
+    font-size: 1rem;
+    transition: var(--transition-fast);
+}
+
+.cart-item-remove:hover {
+    background: rgba(255, 0, 51, 0.2);
+    color: var(--color-red);
+}
+
+.cart-footer {
+    padding: var(--spacing-lg);
+    border-top: 1px solid var(--glass-border);
+}
+
+.cart-total {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: var(--spacing-md);
+    font-size: 1.1rem;
+}
+
+.total-amount {
+    font-family: var(--font-display);
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--color-red);
+}
+
+.cart-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.7);
+    z-index: 1999;
+    opacity: 0;
+    visibility: hidden;
+    transition: var(--transition-normal);
+}
+
+.cart-overlay.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* Cart Button in Nav */
+.cart-btn {
+    position: relative;
+    width: 45px;
+    height: 45px;
+    background: transparent;
+    border: 2px solid var(--glass-border);
+    border-radius: var(--radius-sm);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: var(--transition-fast);
+}
+
+.cart-btn:hover {
+    border-color: var(--color-red);
+}
+
+.cart-icon {
+    font-size: 1.2rem;
+}
+
+.cart-count {
+    position: absolute;
+    top: -8px;
+    right: -8px;
+    width: 22px;
+    height: 22px;
+    background: var(--color-red);
+    border-radius: var(--radius-full);
+    font-size: 0.75rem;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .track-detail-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .track-cover-container {
+        position: static;
+        max-width: 500px;
+        margin: 0 auto;
+    }
+
+    .artist-detail-card {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .artist-stats-detail {
+        justify-content: center;
+    }
+
+    .artist-bio {
+        text-align: center;
+    }
+}
+
+@media (max-width: 768px) {
+    .track-stats {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .stat-item {
+        min-width: 80px;
+    }
+
+    .track-price-section {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .action-buttons {
+        width: 100%;
+        flex-direction: column;
+    }
+
+    .action-buttons .btn {
+        width: 100%;
+    }
+
+    .format-options {
+        flex-direction: column;
+    }
+
+    .cart-sidebar {
+        width: 100%;
+        right: -100%;
+    }
+}
