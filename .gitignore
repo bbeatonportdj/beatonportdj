@@ -1,0 +1,16 @@
+/.DS_Store
+*.log
+node_modules/
+.env
+.vscode/
+.idea/
+Thumbs.db
+*.dmg
+*.mp3
+*.wav
+*.zip
+__MACOSX/
+*.pkg
+*.torrent
+/.cache/
+coverage/

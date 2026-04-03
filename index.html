@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="BeatonportDJ - Premium EDM Music Downloads. Get exclusive tracks, free downloads, and premium beats from top DJs worldwide.">
+    <title>BeatonportDJ - Premium EDM Music Downloads</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Animated Background -->
+    <div class="bg-animation">
+        <div class="wave wave1"></div>
+        <div class="wave wave2"></div>
+        <div class="wave wave3"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-icon">🎧</span>
+                <span class="logo-text">BEATONPORT<span class="accent">DJ</span></span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#tracks">Tracks</a></li>
+                <li><a href="#genres">Genres</a></li>
+                <li><a href="#artists">Artists</a></li>
+                <li><a href="#pricing">Pricing</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="cart-btn" id="cartBtn">
+                    <span class="cart-icon">🛒</span>
+                    <span class="cart-count" id="cartCount">0</span>
+                </button>
+                <button class="btn btn-outline" id="loginBtn">Login</button>
+                <button class="btn btn-primary" id="signupBtn">Sign Up</button>
+            </div>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <ul class="mobile-nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#tracks">Tracks</a></li>
+            <li><a href="#genres">Genres</a></li>
+            <li><a href="#artists">Artists</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#" class="btn btn-primary">Sign Up</a></li>
+        </ul>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <div class="hero-badge">🔥 New Releases Every Week</div>
+            <h1 class="hero-title">
+                <span class="line1">UNLEASH THE</span>
+                <span class="line2 glitch" data-text="BEAT">BEAT</span>
+            </h1>
+            <p class="hero-subtitle">Premium EDM tracks for professional DJs. Download exclusive beats, remixes, and
+                original productions from top artists worldwide.</p>
+            <div class="hero-buttons">
+                <a href="#tracks" class="btn btn-primary btn-lg">
+                    <span>Explore Tracks</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7" />
+                    </svg>
+                </a>
+                <a href="#free" class="btn btn-outline btn-lg">
+                    <span>Free Downloads</span>
+                </a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number" data-target="50000">0</span>+
+                    <span class="stat-label">Tracks</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" data-target="2500">0</span>+
+                    <span class="stat-label">Artists</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" data-target="1000000">0</span>+
+                    <span class="stat-label">Downloads</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="vinyl-player">
+                <div class="vinyl-disc">
+                    <div class="vinyl-label">
+                        <span>BEATONPORT</span>
+                    </div>
+                </div>
+                <div class="tonearm"></div>
+            </div>
+            <div class="equalizer">
+                <div class="eq-bar"></div>
+                <div class="eq-bar"></div>
+                <div class="eq-bar"></div>
+                <div class="eq-bar"></div>
+                <div class="eq-bar"></div>
+                <div class="eq-bar"></div>
+                <div class="eq-bar"></div>
+                <div class="eq-bar"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Tracks Section -->
+    <section class="section tracks-section" id="tracks">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">HOT RELEASES</span>
+                <h2 class="section-title">Featured Tracks</h2>
+                <p class="section-subtitle">Discover the hottest EDM tracks selected by our expert curators</p>
+            </div>
+
+            <div class="filter-tabs">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="house">House</button>
+                <button class="filter-btn" data-filter="basshouse">Bass House</button>
+                <button class="filter-btn" data-filter="techno">Techno</button>
+                <button class="filter-btn" data-filter="trance">Trance</button>
+                <button class="filter-btn" data-filter="dubstep">Dubstep</button>
+                <button class="filter-btn" data-filter="dnb">Drum & Bass</button>
+                <button class="filter-btn" data-filter="bounce">Bounce</button>
+                <button class="filter-btn" data-filter="hiphop">Hip-Hop</button>
+                <button class="filter-btn" data-filter="rnb">R&B</button>
+            </div>
+
+            <div class="tracks-grid" id="tracksGrid">
+                <!-- Track cards will be generated by JavaScript -->
+            </div>
+
+            <div class="load-more">
+                <button class="btn btn-outline btn-lg" id="loadMoreBtn">Load More Tracks</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Free Downloads Section -->
+    <section class="section free-section" id="free">
+        <div class="container">
+            <div class="free-banner">
+                <div class="free-content">
+                    <span class="free-badge">🎁 FREE</span>
+                    <h2 class="free-title">Free Downloads</h2>
+                    <p class="free-text">Get exclusive free tracks every week. No credit card required - just sign up
+                        and start downloading!</p>
+                    <button class="btn btn-primary btn-lg">Get Free Tracks</button>
+                </div>
+                <div class="free-tracks">
+                    <div class="free-track-card" data-genre="house">
+                        <div class="free-track-cover">
+                            <div class="free-icon">🎵</div>
+                            <div class="play-overlay">▶</div>
+                        </div>
+                        <div class="free-track-info">
+                            <h4>Summer Vibes</h4>
+                            <p>DJ Thunder</p>
+                            <span class="free-label">FREE</span>
+                        </div>
+                    </div>
+                    <div class="free-track-card" data-genre="techno">
+                        <div class="free-track-cover">
+                            <div class="free-icon">🎶</div>
+                            <div class="play-overlay">▶</div>
+                        </div>
+                        <div class="free-track-info">
+                            <h4>Dark Matter</h4>
+                            <p>Electra</p>
+                            <span class="free-label">FREE</span>
+                        </div>
+                    </div>
+                    <div class="free-track-card" data-genre="trance">
+                        <div class="free-track-cover">
+                            <div class="free-icon">🎹</div>
+                            <div class="play-overlay">▶</div>
+                        </div>
+                        <div class="free-track-info">
+                            <h4>Euphoria</h4>
+                            <p>Skywave</p>
+                            <span class="free-label">FREE</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Genres Section -->
+    <section class="section genres-section" id="genres">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">EXPLORE</span>
+                <h2 class="section-title">Browse by Genre</h2>
+                <p class="section-subtitle">Find your perfect sound across all EDM subgenres</p>
+            </div>
+            <div class="genres-grid">
+                <div class="genre-card" data-genre="house">
+                    <div class="genre-icon">🏠</div>
+                    <h3>House</h3>
+                    <span class="track-count">12,450 tracks</span>
+                </div>
+                <div class="genre-card" data-genre="techno">
+                    <div class="genre-icon">⚡</div>
+                    <h3>Techno</h3>
+                    <span class="track-count">8,320 tracks</span>
+                </div>
+                <div class="genre-card" data-genre="trance">
+                    <div class="genre-icon">🌀</div>
+                    <h3>Trance</h3>
+                    <span class="track-count">6,780 tracks</span>
+                </div>
+                <div class="genre-card" data-genre="dubstep">
+                    <div class="genre-icon">💥</div>
+                    <h3>Dubstep</h3>
+                    <span class="track-count">5,120 tracks</span>
+                </div>
+                <div class="genre-card" data-genre="dnb">
+                    <div class="genre-icon">🥁</div>
+                    <h3>Drum & Bass</h3>
+                    <span class="track-count">7,890 tracks</span>
+                </div>
+                <div class="genre-card" data-genre="electro">
+                    <div class="genre-icon">🔊</div>
+                    <h3>Electro</h3>
+                    <span class="track-count">4,560 tracks</span>
+                </div>
+                <div class="genre-card" data-genre="future">
+                    <div class="genre-icon">🚀</div>
+                    <h3>Future Bass</h3>
+                    <span class="track-count">3,890 tracks</span>
+                </div>
+                <div class="genre-card" data-genre="hardstyle">
+                    <div class="genre-icon">🔥</div>
+                    <h3>Hardstyle</h3>
+                    <span class="track-count">2,990 tracks</span>
+                </div>
+                <div class="genre-card" data-genre="basshouse">
+                    <div class="genre-icon">🎸</div>
+                    <h3>Bass House</h3>
+                    <span class="track-count">6,240 tracks</span>
+                </div>
+                <div class="genre-card" data-genre="bounce">
+                    <div class="genre-icon">🦘</div>
+                    <h3>Bounce</h3>
+                    <span class="track-count">4,120 tracks</span>
+                </div>
+                <div class="genre-card" data-genre="hiphop">
+                    <div class="genre-icon">🎤</div>
+                    <h3>Hip-Hop</h3>
+                    <span class="track-count">15,780 tracks</span>
+                </div>
+                <div class="genre-card" data-genre="rnb">
+                    <div class="genre-icon">💋</div>
+                    <h3>R&B</h3>
+                    <span class="track-count">9,450 tracks</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Artists Section -->
+    <section class="section artists-section" id="artists">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">TOP TALENT</span>
+                <h2 class="section-title">Featured Artists</h2>
+                <p class="section-subtitle">Discover the most talented producers in the EDM scene</p>
+            </div>
+            <div class="artists-slider">
+                <div class="artists-track" id="artistsTrack">
+                    <!-- Artist cards will be generated by JavaScript -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="section pricing-section" id="pricing">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">PLANS</span>
+                <h2 class="section-title">Choose Your Plan</h2>
+                <p class="section-subtitle">Unlock premium features and unlimited downloads</p>
+            </div>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Free</h3>
+                        <div class="price">
+                            <span class="currency">$</span>
+                            <span class="amount">0</span>
+                            <span class="period">/mo</span>
+                        </div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><span class="check">✓</span> 5 Free Downloads/Month</li>
+                        <li><span class="check">✓</span> 128kbps MP3 Quality</li>
+                        <li><span class="check">✓</span> Browse Full Catalog</li>
+                        <li><span class="cross">✗</span> Exclusive Releases</li>
+                        <li><span class="cross">✗</span> Lossless Audio</li>
+                        <li><span class="cross">✗</span> Commercial License</li>
+                    </ul>
+                    <button class="btn btn-outline btn-full">Get Started</button>
+                </div>
+                <div class="pricing-card featured">
+                    <div class="popular-badge">MOST POPULAR</div>
+                    <div class="pricing-header">
+                        <h3>Premium</h3>
+                        <div class="price">
+                            <span class="currency">$</span>
+                            <span class="amount">14</span>
+                            <span class="period">/mo</span>
+                        </div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><span class="check">✓</span> Unlimited Downloads</li>
+                        <li><span class="check">✓</span> 320kbps MP3 + FLAC</li>
+                        <li><span class="check">✓</span> Early Access</li>
+                        <li><span class="check">✓</span> Exclusive Releases</li>
+                        <li><span class="check">✓</span> Lossless Audio</li>
+                        <li><span class="cross">✗</span> Commercial License</li>
+                    </ul>
+                    <button class="btn btn-primary btn-full">Subscribe Now</button>
+                </div>
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Pro DJ</h3>
+                        <div class="price">
+                            <span class="currency">$</span>
+                            <span class="amount">29</span>
+                            <span class="period">/mo</span>
+                        </div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><span class="check">✓</span> Everything in Premium</li>
+                        <li><span class="check">✓</span> WAV + Stems</li>
+                        <li><span class="check">✓</span> Priority Support</li>
+                        <li><span class="check">✓</span> Commercial License</li>
+                        <li><span class="check">✓</span> DJ Pool Access</li>
+                        <li><span class="check">✓</span> Remix Stems</li>
+                    </ul>
+                    <button class="btn btn-outline btn-full">Go Pro</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Audio Player -->
+    <div class="audio-player" id="audioPlayer">
+        <div class="player-info">
+            <div class="player-cover">
+                <div class="cover-placeholder">🎵</div>
+            </div>
+            <div class="player-track-info">
+                <span class="player-title">Select a track</span>
+                <span class="player-artist">-</span>
+            </div>
+        </div>
+        <div class="player-controls">
+            <button class="control-btn" id="prevBtn">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M6 6h2v12H6zm3.5 6l8.5 6V6z" />
+                </svg>
+            </button>
+            <button class="control-btn play-btn" id="playBtn">
+                <svg class="play-icon" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M8 5v14l11-7z" />
+                </svg>
+                <svg class="pause-icon" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"
+                    style="display: none;">
+                    <path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z" />
+                </svg>
+            </button>
+            <button class="control-btn" id="nextBtn">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M6 18l8.5-6L6 6v12zM16 6v12h2V6h-2z" />
+                </svg>
+            </button>
+        </div>
+        <div class="player-progress">
+            <span class="time-current">0:00</span>
+            <div class="progress-bar">
+                <div class="progress-fill" id="progressFill"></div>
+            </div>
+            <span class="time-total">3:45</span>
+        </div>
+        <div class="player-volume">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                    d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z" />
+            </svg>
+            <div class="volume-slider">
+                <div class="volume-fill" id="volumeFill"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <span class="logo-icon">🎧</span>
+                        <span class="logo-text">BEATONPORT<span class="accent">DJ</span></span>
+                    </a>
+                    <p>The ultimate destination for EDM producers and DJs. Premium quality tracks, exclusive releases,
+                        and the hottest beats in electronic music.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link">📘</a>
+                        <a href="#" class="social-link">📸</a>
+                        <a href="#" class="social-link">🐦</a>
+                        <a href="#" class="social-link">🎵</a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#tracks">All Tracks</a></li>
+                        <li><a href="#genres">Genres</a></li>
+                        <li><a href="#artists">Artists</a></li>
+                        <li><a href="#pricing">Pricing</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Community</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Licensing</a></li>
+                        <li><a href="#">Copyright</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 BeatonportDJ. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal -->
+    <div class="modal" id="authModal">
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose">&times;</button>
+            <div class="modal-body" id="modalBody">
+                <!-- Modal content will be dynamically inserted -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Shopping Cart Sidebar -->
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h2>🛒 Shopping Cart</h2>
+            <button class="cart-close" id="cartClose">×</button>
+        </div>
+        <div class="cart-items" id="cartItems"></div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span class="total-amount" id="cartTotal">$0.00</span>
+            </div>
+            <button class="btn btn-primary btn-full" id="checkoutBtn">Checkout</button>
+        </div>
+    </div>
+    <div class="cart-overlay" id="cartOverlay"></div>
+
+    <script src="cart.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
